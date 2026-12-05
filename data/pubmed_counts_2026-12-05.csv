@@ -1,0 +1,10 @@
+step,description,query,pubmed_hits,searched
+1,P (MeSH only),"""Osteoarthritis, Knee""[MeSH]",34457,2026-12-05
+2,P (MeSH OR text words),"""Osteoarthritis, Knee""[MeSH] OR knee osteoarthritis[tiab] OR knee OA[tiab]",44013,2026-12-05
+3,P AND I,"#2 AND (""Exercise Therapy""[MeSH] OR exercise*[tiab])",3937,2026-12-05
+4,P AND I AND O,"#3 AND (pain[tiab] OR ""Pain""[MeSH])",2530,2026-12-05
+5,#4 + RCT publication type,#4 AND randomized controlled trial[pt],742,2026-12-05
+6,#4 + sensitive RCT filter,#4 AND (randomized controlled trial[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR randomly[tiab]),1508,2026-12-05
+7,P AND I + systematic review/meta-analysis,#3 AND (systematic review[pt] OR meta-analysis[pt]),410,2026-12-05
+8,MeSH-only P AND I AND RCT,"""Osteoarthritis, Knee""[MeSH] AND ""Exercise Therapy""[MeSH] AND randomized controlled trial[pt]",712,2026-12-05
+9,Unstructured keywords,knee osteoarthritis exercise,7733,2026-12-05
