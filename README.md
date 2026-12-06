@@ -1,8 +1,8 @@
-# Evidence-Based Medicine for Health and Rehabilitation Professionals — Companion Notebooks
+# Evidence-Based Medicine for Health and Rehabilitation Professionals: Companion Notebooks
 
-Practice notebooks for the textbook **_Evidence-Based Medicine for Health and Rehabilitation Professionals: Asking, Appraising and Applying Clinical Evidence_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** — [ksair.org](https://ksair.org).
+Practice notebooks for the textbook **_Evidence-Based Medicine for Health and Rehabilitation Professionals: Asking, Appraising and Applying Clinical Evidence_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** ([ksair.org](https://ksair.org)).
 
-Each chapter has one Google Colab notebook that reproduces the chapter's tables and figures by **re-analysing real studies** — from James Lind's scurvy experiment (1747) and the MRC streptomycin trial (1948) to modern randomised trials, cohorts and published meta-analyses — together with clearly labelled simulations. No installation is needed: click **Open in Colab** next to a chapter, then choose **Runtime → Run all**.
+Each chapter has one Google Colab notebook that reproduces the chapter's tables and figures by **re-analysing real studies**, from James Lind's scurvy experiment (1747) and the MRC streptomycin trial (1948) to modern randomised trials, cohorts and published meta-analyses, together with clearly labelled simulations. No installation is needed: click **Open in Colab** next to a chapter, then choose **Runtime → Run all**.
 
 ## Notebooks
 
